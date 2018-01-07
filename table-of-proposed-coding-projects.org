@@ -1,0 +1,12 @@
+* Table of proposed Coding Projects
+** Extending Parsec with State Management and Invoice Controller
+*Mentor(s)*: Amit Kumar Jaiswal
+
+*Project description:*
+The goal of this project is to implement the state management of Parsec using Kafka streams which auto handles the partitioning when scaling and [[samza.apache.org][Samza]] for state keeping including persistence on RocksDB and compacted topics. However, the next task is to add Invoice Controller, crypto signature for public operation with RestAPIs.
+
+*Project Link:* [[https://github.com/quanonblocks/Parsec][https://github.com/quanonblocks/Parsec]]
+
+*Required Skills:* Scala, Apache Kafka, [[https://rusty.ozlabs.org/?p=462][HTLCs]], Basic knowledge of Blockchain/Ethereum 
+
+*Contact:* amit@quanonblocks.com
