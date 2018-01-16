@@ -22,3 +22,16 @@ The goal of this project is to make it easy to create HD light wallets by connec
 *Required Skills:* Rust, Bitcoin Core, Basic knowledge of cryptowallets
 
 *Contact:* amit@quanonblocks.com
+
+** QuanonOS: An operating system for the next generation
+*Mentor(s)*: Akshay Arora, Vipin Rathi, Amit Kumar Jaiswal
+
+*Project description:*
+QuanonOS is an open source based project which aims to integrate blockchain and cryptocurrency technologies to make them accessible to users of all technical abilities. Providing a secure environment, an approachable interface, and a collection of precompiled software packages available from its repositories. The primary goal of QuanonOS is to accelerate the adoption of web 3.0 technologies by providing a universal platform for their use and creation. By bridging the technical gap between those developing these technologies and those who might benefit from their use, it will make it simple for new users to get online with these exciting new tools.
+
+/Impact/: QuanonOS strives to leverage and make accessible the full range of economic and political technologies offered by development of cryptography. This includes cold storage for cryptocurrency assets, blockchain based voting, smart contracts, digital identification, and other applications that haven't been imagined yet.
+
+/Motivation/: Moving a step beyond the traditional open source development model, QuanonOS is organized as a DAO and built entirely with free software. This is both a reflection of trust in the technologies promoted by QuanonOS and also an experiment to demonstrate the feasibility of DAOs. The project will be fueled by community initiative and free of influence by centralized organizations, whether for profit or not.
+By connecting members of the community in novel ways, we are aiming to create an ecosystem of developers, end users, and software tools that grows with and drives innovation of the Web 3.0 space. The connective tissues of this construct are blockchain based identity systems and peer-to-peer networks. Distributed storage and computing solutions provide the possibility of a future where our codebase can be hosted publicly and independently of a central repository provider, and binary software packages can be compiled in a decentralized machine which provides a verifiable record of their contents.
+
+*Required Skills:* C++, Python (or any scripting language), System programming, Cryptography, Linux/UNIX, Knowledge of Operating System, Bitcoin Core
