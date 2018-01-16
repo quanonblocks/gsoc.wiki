@@ -11,6 +11,16 @@ The goal of this project is to implement the state management of Parsec using Ka
 
 *Contact:* amit@quanonblocks.com
 
+** Develop a Blockchain framework for geospatial applications
+*Mentor(s)*: Amit Kumar Jaiswal, Akshay Arora
+
+*Project description:*
+The goal of this project is to develop a Blockchain framework for geospatial applications. Blockchain is potentially safer and cheaper than traditional centralized databases, is resilient to attacks, enhances transparency and accountability and puts people in control of their own data. Geospatial data are often collected and stored by diverse organizations in different repositories. Interoperability between these diverse set of spatio-temporal datasets is a major challenge.
+
+*Required Skills:* Solidity, Blockchain, Javascript.
+
+*Contact:* amit@quanonblocks.com
+
 ** Plume Wallet
 *Mentor(s)*: Amit Kumar Jaiswal
 
@@ -35,3 +45,5 @@ QuanonOS is an open source based project which aims to integrate blockchain and 
 By connecting members of the community in novel ways, we are aiming to create an ecosystem of developers, end users, and software tools that grows with and drives innovation of the Web 3.0 space. The connective tissues of this construct are blockchain based identity systems and peer-to-peer networks. Distributed storage and computing solutions provide the possibility of a future where our codebase can be hosted publicly and independently of a central repository provider, and binary software packages can be compiled in a decentralized machine which provides a verifiable record of their contents.
 
 *Required Skills:* C++, Python (or any scripting language), System programming, Cryptography, Linux/UNIX, Knowledge of Operating System, Bitcoin Core
+
+*Contact:* akshay@quanonblocks.com, amit@quanonblocks.com
