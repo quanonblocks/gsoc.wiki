@@ -10,3 +10,15 @@ The goal of this project is to implement the state management of Parsec using Ka
 *Required Skills:* Scala, Apache Kafka, [[https://rusty.ozlabs.org/?p=462][HTLCs]], Basic knowledge of Blockchain/Ethereum 
 
 *Contact:* amit@quanonblocks.com
+
+** Plume Wallet
+*Mentor(s)*: Amit Kumar Jaiswal
+
+*Project description:*
+The goal of this project is to make it easy to create HD light wallets by connecting it to remote nodes, this wallet should act as a signing client including additional features like store/generate any number of derived keys based on the master key.
+
+*Project Link:* [[https://github.com/quanonblocks/Plume_Wallet][https://github.com/quanonblocks/Plume_Wallet]]
+
+*Required Skills:* Rust, Bitcoin Core, Basic knowledge of cryptowallets
+
+*Contact:* amit@quanonblocks.com
