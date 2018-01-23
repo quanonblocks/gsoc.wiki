@@ -2,7 +2,7 @@ The application process has several steps. Before contacting anybody verify that
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
 of the project you are interested in. You have to convince him that you are the right person to get the job
 done. The next step is to work out more details and to contact the mentoring organization by providing
-the following information by email to [contact@quanon.org](mailto:contact@quanon.org):
+the following information by email to [admin@quanonblocks.com](mailto:admin@quanonblocks.com):
 
 ## Project:
   * Select a project in the list and provide your personal and detailed description. If you wish to work on another idea of your own, we are pretty open as long as this serves the goal of consolidating Quanonblocks as a whole.
