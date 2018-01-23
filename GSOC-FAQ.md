@@ -31,9 +31,8 @@ You should clearly define what you expect from your students in the "test" part 
 
 ## Can you decide to not run a project if you don't find students with enough skills? 
 
-Yes if all the students that apply are clearly not good enough (or not autonomous enough), you should not accept them. However the Quanonblocks project regularly gets more slots than we can use from Google, so it may be
-worth it to take a chance on a student that you are unsure about. 
-
+Yes if all the students that apply are clearly not good enough (or not autonomous enough), you should not accept all of them instead we look to students experience on particular skills needed for a project.
+ 
 Keep in mind that the main purpose of GSOC is to teach the students about open-source Blockchain, Ethereum & Hyperledger development, and that advancing your particular project is of secondary concern.
 
 Also keep in mind that a student must establish contact with mentors (preferably by completing project tests to
