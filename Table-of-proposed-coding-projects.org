@@ -19,7 +19,7 @@ The goal of this project is to develop a Blockchain framework for geospatial app
 
 *Required Skills:* Solidity, Blockchain, Javascript.
 
-*Contact:* amit@quanonblocks.com
+*Contact:* amit@quanonblocks.com, akshay@quanonblocks.com
 
 ** Health System Data Integration and integrity with Universal CCD
 *Mentor(s)*: Akshay Arora, Amit Kumar Jaiswal 
@@ -31,7 +31,7 @@ The goal of this project is to use open source technologies like Ethereum, Block
 
 *Required Skills:* Ethereum, IPFS, Solidity, Javascript
 
-*Contact:* Akshay Arora, Amit Kumar Jaiswal
+*Contact:* akshay@quanonblocks.com, amit@quanonblocks.com
 
 ** Plume Wallet
 *Mentor(s)*: Amit Kumar Jaiswal
