@@ -21,6 +21,18 @@ The goal of this project is to develop a Blockchain framework for geospatial app
 
 *Contact:* amit@quanonblocks.com
 
+** Health System Data Integration and integrity with Universal CCD
+*Mentor(s)*: Akshay Arora, Amit Kumar Jaiswal 
+
+*Project description:*
+The goal of this project is to use open source technologies like Ethereum, Blockchain technologies to build a Electronic document exchange standard for sharing patient info. It should include pertinent information about current and past health status in a form that can be shared by all computer applications, including Web browsers, electronic medical record (EMR) and Electronic health record (EHR) software systems. 
+
+*Project Link:* [[https://github.com/quanonblocks/Universal-CCD][https://github.com/quanonblocks/Universal-CCD]]
+
+*Required Skills:* Ethereum, IPFS, Solidity, Javascript
+
+*Contact:* Akshay Arora, Amit Kumar Jaiswal
+
 ** Plume Wallet
 *Mentor(s)*: Amit Kumar Jaiswal
 
