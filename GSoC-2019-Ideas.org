@@ -1,0 +1,69 @@
+* GSoC 2019 Ideas - Table of proposed Coding Projects
+
+** Interactive Smart contract (ISC)
+*Mentors*: @akshayaurora, @amitkumarj441, @viprat
+
+*Project Description:*
+ISC is a web-based IDE for smart contract is based on [[https://developers.google.com/blockly/][Google Blockly API]], which is a well known visual code generator.
+
+This project involves creating a web-based programming editor for smart contract that would assist programming smart contract with visually drag and drop code blocks to and generate fully compatible smart contract source code based on [[https://github.com/EOSIO/eos][EOSIO]] as an initial feature.
+
+*Present Status of the work:*
+As per our knowledge, there is no such kind of IDE available for Smart Contract or any other open source smart contract framework. 
+There are few open source companies that are also working on the development of almost similar kind of tools [[https://github.com/pipeos-one/pipeline-meteor][Pipeos-one]] is one of them. Though they have limitation on programming from already deployed contracts.
+
+*Benefits:*
+The proposed IDE will be very much helpful for the beginners or who don't have sufficient knowledge of writing smart contract. This GUI will help in maintaining the quality of the work for developers, educators as well as the broader research community. The students also have the potential to submitting a pull request upstream to the Ethereum community, if relevant.
+
+*Deliverables:* Visual IDE for Smart Contract
+
+*Required Skills:* JavaScript, Python, Basics of Smart Contract
+
+*Community and Code License:* Apache License 2.0
+
+
+** Extending Parsec with State Management and Invoice Controller
+*Mentor(s)*: @amitkumarj441
+
+*Project description:*
+The goal of this project is to implement the state management of Parsec using Kafka streams which auto handles the partitioning when scaling and [[samza.apache.org][Samza]] for state keeping including persistence on RocksDB and compacted topics. However, the next task is to add Invoice Controller, crypto signature for public operation with RestAPIs.
+
+*Project Link:* [[https://github.com/quanonblocks/Parsec][https://github.com/quanonblocks/Parsec]]
+
+*Required Skills:* Scala, Apache Kafka, [[https://rusty.ozlabs.org/?p=462][HTLCs]], Blockchain/Ethereum 
+
+*Contact:* amitkumarj441@gmail.com
+
+** Develop a Blockchain framework for geospatial applications
+*Mentor(s)*: @amitkumarj441, @viprat, @akshayaurora
+
+*Project description:*
+The goal of this project is to develop a Blockchain framework for geospatial applications. Blockchain is potentially safer and cheaper than traditional centralized databases, is resilient to attacks, enhances transparency and accountability and puts people in control of their own data. Geospatial data are often collected and stored by diverse organizations in different repositories. Interoperability between these diverse set of spatio-temporal datasets is a major challenge.
+
+*Required Skills:* Solidity, Blockchain, Javascript.
+
+*Contact:* amitkumarj441@gmail.com, vipin68_scs@jnu.ac.in, akshay@quanonblocks.com
+
+** Health System Data Integration and integrity with Universal CCD
+*Mentor(s)*: @akshayaurora, @viprat
+
+*Project description:*
+The goal of this project is to use open source technologies like Ethereum, Blockchain technologies to build a Electronic document exchange standard for sharing patient info. It should include pertinent information about current and past health status in a form that can be shared by all computer applications, including Web browsers, electronic medical record (EMR) and Electronic health record (EHR) software systems. 
+
+*Project Link:* [[https://github.com/quanonblocks/Universal-CCD][https://github.com/quanonblocks/Universal-CCD]]
+
+*Required Skills:* Ethereum, IPFS, Solidity, Javascript
+
+*Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in
+
+** Plume Wallet
+*Mentor(s)*: @akshayaurora, @viprat, @amitkumarj441
+
+*Project description:*
+The goal of this project is to make it easy to create HD light wallets by connecting it to remote nodes, this wallet should act as a signing client including additional features like store/generate any number of derived keys based on the master key.
+
+*Project Link:* [[https://github.com/quanonblocks/Plume_Wallet][https://github.com/quanonblocks/Plume_Wallet]]
+
+*Required Skills:* Rust, Bitcoin Core, Basic knowledge of crypto wallet
+
+*Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in
