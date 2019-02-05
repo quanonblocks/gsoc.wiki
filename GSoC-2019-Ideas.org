@@ -1,5 +1,18 @@
 * GSoC 2019 Ideas - Table of proposed Coding Projects
 
+** Plume Wallet
+*Mentor(s)*: @akshayaurora, @viprat, @amitkumarj441
+
+*Project description:*
+The goal of this project is to make it easy to create HD light wallets by connecting it to remote nodes, this wallet should act as a signing client including additional features like store/generate any number of derived keys based on the master key.
+
+*Project Link:* [[https://github.com/quanonblocks/Plume_Wallet][https://github.com/quanonblocks/Plume_Wallet]]
+
+*Required Skills:* Rust, Bitcoin Core, Basic knowledge of crypto wallet
+
+*Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in
+
+
 ** Interactive Editor for Smart contract (IESC)
 *Mentors*: @akshayaurora, @amitkumarj441, @viprat
 
@@ -53,17 +66,5 @@ The goal of this project is to use open source technologies like Ethereum, Block
 *Project Link:* [[https://github.com/quanonblocks/Universal-CCD][https://github.com/quanonblocks/Universal-CCD]]
 
 *Required Skills:* Ethereum, IPFS, Solidity, Javascript
-
-*Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in
-
-** Plume Wallet
-*Mentor(s)*: @akshayaurora, @viprat, @amitkumarj441
-
-*Project description:*
-The goal of this project is to make it easy to create HD light wallets by connecting it to remote nodes, this wallet should act as a signing client including additional features like store/generate any number of derived keys based on the master key.
-
-*Project Link:* [[https://github.com/quanonblocks/Plume_Wallet][https://github.com/quanonblocks/Plume_Wallet]]
-
-*Required Skills:* Rust, Bitcoin Core, Basic knowledge of crypto wallet
 
 *Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in
