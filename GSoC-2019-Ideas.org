@@ -1,14 +1,36 @@
 * GSoC 2019 Ideas - Table of proposed Coding Projects
 
-** Plume Wallet
+** Automatic Detection and Reporting of traffic violation offence.
+*Mentor(s)*: @akshayaurora, @viprat, @amitkumarj441
+
+*Project description:* 
+Dash Cameras are increasingly becoming a norm in todays world,  our project offers  app that can use the camera feed from the dash cam or your mobile phone and automatically detect any traffic violation or accident happening in front of your car.
+
+We need to develop a prototype to demonstrate how Deep Learning, IPFS and Blockchain can be applied together in practice to achieve the project goal.
+
+Our App is a Mobile Application written using Python & Kivy Framework which uses FFmpeg library to decode and stream live video from cameras use ONVIF protocol, HTTP, RTSP or device build-in cameras.
+
+We utilize Yolo deep learning object detection to identify different pesetas models for known events like crashes, & different types of traffic infractions. 
+
+Users are given option to store alarm locally or report online on social media.
+The system automatically uses the device UUID used as key to store `event hash` to blockchains a `proof of existence`.
+
+The event hash stores the recorded doe of the event & or details of the device the video was recorded on for authenticating issues later on.
+
+*Required Skills*: Python, Kivy,  Computer Vision, FFMpeg, Blockchain, Swarm/IPFS
+
+*Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in
+
+
+** Hybrid Crosschain Wallet
 *Mentor(s)*: @akshayaurora, @viprat, @amitkumarj441
 
 *Project description:*
-The goal of this project is to make it easy to create HD light wallets by connecting it to remote nodes, this wallet should act as a signing client including additional features like store/generate any number of derived keys based on the master key.
+Hybrid Cross chain Wallet is a light weight Wallet utilising light nodes. The main goal of the project is to allow users to have one major pub key to be utilised as a master key for their wallets on every chain out there. This would be extending functionality implemented in plume wallet linked below.
 
 *Project Link:* [[https://github.com/quanonblocks/Plume_Wallet][https://github.com/quanonblocks/Plume_Wallet]]
 
-*Required Skills:* Rust, Bitcoin Core, Basic knowledge of crypto wallet
+*Required Skills:* Python, Kivy, Bitcoin Core, Basic knowledge of crypto wallets like Electrum
 
 *Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in
 
