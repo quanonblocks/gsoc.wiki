@@ -1,10 +1,10 @@
 * GSoC 2019 Ideas - Table of proposed Coding Projects
 
-** Interactive Smart contract (ISC)
+** Interactive Editor for Smart contract (IESC)
 *Mentors*: @akshayaurora, @amitkumarj441, @viprat
 
 *Project Description:*
-ISC is a web-based IDE for smart contract is based on [[https://developers.google.com/blockly/][Google Blockly API]], which is a well known visual code generator.
+IESC is a web-based IDE for smart contract is based on [[https://developers.google.com/blockly/][Google Blockly API]], which is a well known visual code generator.
 
 This project involves creating a web-based programming editor for smart contract that would assist programming smart contract with visually drag and drop code blocks to and generate fully compatible smart contract source code based on [[https://github.com/EOSIO/eos][EOSIO]] as an initial feature.
 
