@@ -19,7 +19,7 @@ The event hash stores the recorded doe of the event & or details of the device t
 
 *Required Skills*: Python, Kivy,  Computer Vision, FFMpeg, Blockchain, Swarm/IPFS
 
-*Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in
+*Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in, amitkumarj441@gmail.com
 
 
 ** Hybrid Crosschain Wallet
@@ -32,7 +32,7 @@ Hybrid Cross chain Wallet is a light weight Wallet utilising light nodes. The ma
 
 *Required Skills:* Python, Kivy, Bitcoin Core, Basic knowledge of crypto wallets like Electrum
 
-*Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in
+*Contact:* akshay@quanonblocks.com, vipin68_scs@jnu.ac.in, amitkumarj441@gmail.com
 
 
 ** Interactive Editor for Smart contract (IESC)
@@ -48,7 +48,7 @@ As per our knowledge, there is no such kind of IDE available for Smart Contract 
 There are few open source companies that are also working on the development of almost similar kind of tools [[https://github.com/pipeos-one/pipeline-meteor][Pipeos-one]] is one of them. Though they have limitation on programming from already deployed contracts.
 
 *Benefits:*
-The proposed IDE will be very much helpful for the beginners or who don't have sufficient knowledge of writing smart contract. This GUI will help in maintaining the quality of the work for developers, educators as well as the broader research community. The students also have the potential to submitting a pull request upstream to the Ethereum community, if relevant.
+The proposed IDE will be very much helpful for the beginners or who don't have sufficient knowledge of writing smart contract. This GUI will help in maintaining the quality of the work for developers, educators as well as the broader research community. The students also have the potential to submit a pull request upstream to the Ethereum community, if relevant.
 
 *Deliverables:* Visual IDE for Smart Contract
 
@@ -83,7 +83,7 @@ The goal of this project is to develop a Blockchain framework for geospatial app
 *Mentor(s)*: @akshayaurora, @viprat
 
 *Project description:*
-The goal of this project is to use open source technologies like Ethereum, Blockchain technologies to build a Electronic document exchange standard for sharing patient info. It should include pertinent information about current and past health status in a form that can be shared by all computer applications, including Web browsers, electronic medical record (EMR) and Electronic health record (EHR) software systems. 
+The goal of this project is to use open source technologies like Ethereum, Blockchain technologies to build an Electronic document exchange standard for sharing patient info. It should include pertinent information about current and past health status in a form that can be shared by all computer applications, including Web browsers, electronic medical record (EMR) and Electronic health record (EHR) software systems. 
 
 *Project Link:* [[https://github.com/quanonblocks/Universal-CCD][https://github.com/quanonblocks/Universal-CCD]]
 
