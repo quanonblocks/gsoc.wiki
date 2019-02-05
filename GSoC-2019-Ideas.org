@@ -1,6 +1,6 @@
 * GSoC 2019 Ideas - Table of proposed Coding Projects
 
-** Automatic Detection and Reporting of traffic violation offence.
+** Automatic Detection and Reporting of traffic violation offence
 *Mentor(s)*: @akshayaurora, @viprat, @amitkumarj441
 
 *Project description:* 
